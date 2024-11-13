@@ -2,4 +2,4 @@
 
 **[Clique aqui para ver 👀](https://fakebx.github.io/)**
 
-**OBS: ainda está em construção!** 
+**OBS: Meus primeiros passos na programação!** 
